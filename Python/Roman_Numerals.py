@@ -18,4 +18,4 @@ class Solution(object):
 
 
 solution = Solution()
-solution.romanToInt('mciii')
+solution.romanToInt('iv')
